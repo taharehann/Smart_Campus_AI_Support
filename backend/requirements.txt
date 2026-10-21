@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.0.0
+pydantic-settings
+numpy
+pandas
+scikit-learn
+pytest
+pytest-cov
+httpx
+
