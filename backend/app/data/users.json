@@ -1,0 +1,31 @@
+[
+  {
+    "user_id": "u_ali",
+    "name": "Ali",
+    "role": "student",
+    "department": "CS",
+    "kb_subject": "Ali"
+  },
+  {
+    "user_id": "u_sara",
+    "name": "Sara",
+    "role": "student",
+    "department": "CS",
+    "kb_subject": "Sara"
+  },
+  {
+    "user_id": "u_khan",
+    "name": "Dr. Khan",
+    "role": "instructor",
+    "department": "CS",
+    "kb_subject": "DrKhan"
+  },
+  {
+    "user_id": "u_staff1",
+    "name": "Admin Staff",
+    "role": "staff",
+    "department": "Administration",
+    "kb_subject": "Staff1"
+  }
+]
+

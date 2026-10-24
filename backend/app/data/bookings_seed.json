@@ -1,0 +1,19 @@
+[
+  {
+    "booking_id": "book_seed_001",
+    "resource_id": "Lab1",
+    "slot": "Mon-09",
+    "user_id": "u_khan",
+    "attendees": 25,
+    "confirmed_at": "2026-11-09T08:00:00Z"
+  },
+  {
+    "booking_id": "book_seed_002",
+    "resource_id": "SeminarHall1",
+    "slot": "Tue-10",
+    "user_id": "u_staff1",
+    "attendees": 60,
+    "confirmed_at": "2026-11-09T08:30:00Z"
+  }
+]
+

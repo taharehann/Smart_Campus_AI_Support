@@ -1,0 +1,53 @@
+{
+  "facts": [
+    "Student(Ali)",
+    "Student(Sara)",
+    "Enrolled(Ali, AI)",
+    "Completed(Ali, ProgrammingFundamentals)",
+    "Teaches(DrKhan, AI)",
+    "Role(Staff1, staff)"
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "if": ["Teaches(x, c)"],
+      "then": "Instructor(x, c)"
+    },
+    {
+      "id": "R2",
+      "if": ["Enrolled(x, c)"],
+      "then": "UsedLab(x, Lab1)"
+    },
+    {
+      "id": "R3",
+      "if": ["Student(x)", "Completed(x, ProgrammingFundamentals)"],
+      "then": "Eligible(x, AI)"
+    },
+    {
+      "id": "R4",
+      "if": ["Instructor(x, c)"],
+      "then": "UsedLab(x, Lab1)"
+    },
+    {
+      "id": "R5",
+      "if": ["Instructor(x, c)"],
+      "then": "MayBook(x, Lab1)"
+    },
+    {
+      "id": "R6",
+      "if": ["Student(x)", "UsedLab(x, Lab1)"],
+      "then": "MayBook(x, Lab1)"
+    },
+    {
+      "id": "R7",
+      "if": ["Role(x, staff)"],
+      "then": "MayBook(x, Seminar_Room)"
+    },
+    {
+      "id": "R8",
+      "if": ["Instructor(x, c)"],
+      "then": "MayBook(x, Exam_Hall)"
+    }
+  ]
+}
+

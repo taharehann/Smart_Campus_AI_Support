@@ -1,0 +1,98 @@
+[
+  {
+    "booking_id": "book_seed_001",
+    "resource_id": "Lab1",
+    "slot": "Mon-09",
+    "user_id": "u_khan",
+    "attendees": 25,
+    "confirmed_at": "2026-11-09T08:00:00Z"
+  },
+  {
+    "booking_id": "book_seed_002",
+    "resource_id": "SeminarHall1",
+    "slot": "Tue-10",
+    "user_id": "u_staff1",
+    "attendees": 60,
+    "confirmed_at": "2026-11-09T08:30:00Z"
+  },
+  {
+    "booking_id": "book_req_20261129_135548_41ccfa",
+    "resource_id": "Lab1",
+    "slot": "Mon-10",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T13:55:48.426025+00:00"
+  },
+  {
+    "booking_id": "book_req_20261129_140500_687a2e",
+    "resource_id": "ExamRoom1",
+    "slot": "Mon-10",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T14:05:00.356373+00:00"
+  },
+  {
+    "booking_id": "book_req_20261129_140510_aa869f",
+    "resource_id": "Lab2",
+    "slot": "Mon-10",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T14:05:10.156570+00:00"
+  },
+  {
+    "booking_id": "book_req_20261129_140516_65420a",
+    "resource_id": "SeminarHall1",
+    "slot": "Mon-10",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T14:05:16.548820+00:00"
+  },
+  {
+    "booking_id": "book_req_20261129_140521_7a0bee",
+    "resource_id": "SeminarHall1",
+    "slot": "Tue-14",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T14:05:21.023337+00:00"
+  },
+  {
+    "booking_id": "book_req_20261129_140526_80bc92",
+    "resource_id": "SeminarHall1",
+    "slot": "Wed-11",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T14:05:26.629776+00:00"
+  },
+  {
+    "booking_id": "book_req_20261129_140541_f2dae5",
+    "resource_id": "ExamRoom1",
+    "slot": "Wed-11",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-11-29T14:05:41.828847+00:00"
+  },
+  {
+    "booking_id": "book_req_20261207_040939_4d00ef",
+    "resource_id": "Room101",
+    "slot": "Mon-10",
+    "user_id": "u_ali",
+    "attendees": 25,
+    "confirmed_at": "2026-12-07T04:09:39.458800+00:00"
+  },
+  {
+    "booking_id": "book_req_20261207_045613_6fedae",
+    "resource_id": "Lab1",
+    "slot": "Tue-10",
+    "user_id": "u_khan",
+    "attendees": 20,
+    "confirmed_at": "2026-12-07T04:56:13.353410+00:00"
+  },
+  {
+    "booking_id": "book_req_20261207_045613_702496",
+    "resource_id": "ExamRoom1",
+    "slot": "Tue-10",
+    "user_id": "u_khan",
+    "attendees": 15,
+    "confirmed_at": "2026-12-07T04:56:13.514926+00:00"
+  }
+]

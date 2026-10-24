@@ -1,0 +1,39 @@
+{
+  "nodes": {
+    "Main_Gate": [0.0, 4.0],
+    "Bus_Stop": [0.0, 1.0],
+    "Parking": [2.0, 4.0],
+    "Medical_Center": [1.0, 1.0],
+    "Hostel": [2.0, 0.0],
+    "Admin_Block": [3.0, 5.0],
+    "Cafeteria": [4.0, 1.0],
+    "Student_Services": [6.0, 5.0],
+    "Library": [6.0, 2.0],
+    "Science_Block": [7.0, 1.0],
+    "Exam_Hall": [8.0, 5.0],
+    "AI_Lab": [9.0, 2.0],
+    "Seminar_Room": [10.0, 4.0]
+  },
+  "edges": [
+    {"from": "Main_Gate", "to": "Parking", "weight": 2.0},
+    {"from": "Main_Gate", "to": "Admin_Block", "weight": 4.0},
+    {"from": "Main_Gate", "to": "Bus_Stop", "weight": 1.0},
+    {"from": "Main_Gate", "to": "Hostel", "weight": 5.0},
+    {"from": "Parking", "to": "Bus_Stop", "weight": 2.0},
+    {"from": "Parking", "to": "Science_Block", "weight": 3.0},
+    {"from": "Bus_Stop", "to": "Medical_Center", "weight": 2.0},
+    {"from": "Medical_Center", "to": "Hostel", "weight": 3.0},
+    {"from": "Hostel", "to": "Cafeteria", "weight": 2.0},
+    {"from": "Admin_Block", "to": "Student_Services", "weight": 1.0},
+    {"from": "Admin_Block", "to": "Exam_Hall", "weight": 2.0},
+    {"from": "Student_Services", "to": "Library", "weight": 2.0},
+    {"from": "Exam_Hall", "to": "Seminar_Room", "weight": 1.0},
+    {"from": "Exam_Hall", "to": "Science_Block", "weight": 3.0},
+    {"from": "Seminar_Room", "to": "Science_Block", "weight": 2.0},
+    {"from": "Cafeteria", "to": "Library", "weight": 2.0},
+    {"from": "Cafeteria", "to": "Science_Block", "weight": 3.0},
+    {"from": "Library", "to": "AI_Lab", "weight": 3.0},
+    {"from": "Science_Block", "to": "AI_Lab", "weight": 1.0}
+  ]
+}
+
