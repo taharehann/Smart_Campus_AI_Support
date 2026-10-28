@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-11-09T06:12:07.475459+00:00",
+  "seed": 42,
+  "n_samples": 2000,
+  "features": [
+    "role",
+    "request_type",
+    "severity",
+    "time_sensitivity",
+    "crowd_level",
+    "distance",
+    "eligibility"
+  ],
+  "classes": [
+    "Low",
+    "Normal",
+    "High",
+    "Urgent"
+  ],
+  "class_to_idx": {
+    "Low": 0,
+    "Normal": 1,
+    "High": 2,
+    "Urgent": 3
+  },
+  "architecture": {
+    "mlp": {
+      "layer_sizes": [
+        7,
+        4,
+        3,
+        4
+      ],
+      "hidden_activations": "tanh",
+      "output_activation": "softmax",
+      "loss": "cross_entropy",
+      "learning_rate": 0.05,
+      "epochs": 500,
+      "batch_size": 32
+    },
+    "perceptron": {
+      "n_features": 7,
+      "activation": "step",
+      "learning_rate": 0.1,
+      "epochs": 50
+    }
+  },
+  "training_summary": {
+    "mlp_final_train_loss": 0.27434,
+    "mlp_final_val_loss": 0.27593,
+    "mlp_final_val_acc": 0.88
+  }
+}
